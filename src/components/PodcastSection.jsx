@@ -10,11 +10,11 @@ export default function PodcastSection() {
         {/* Left Column */}
         <div>
           <ScrollReveal>
-            <p className="font-script text-3xl md:text-4xl mb-4">Education</p>
+            <p className="font-script text-3xl md:text-4xl mb-4">Background</p>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
             <h2 className="text-4xl md:text-6xl lg:text-[7rem] font-oswald tracking-tighter leading-[1.1] mb-10 uppercase">
-              AWARDS & <br /> EDUCATION
+              IMPACT & <br /> EXECUTION
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
@@ -25,10 +25,10 @@ export default function PodcastSection() {
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Master's Degree
+                    Core Focus
                   </p>
                   <p className="text-sm md:text-base">
-                    MSc Digital Marketing, Trinity College Dublin
+                    Digital Strategy & Execution for Growing Brands
                   </p>
                 </div>
               </div>
@@ -38,10 +38,10 @@ export default function PodcastSection() {
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Award · 2025
+                    Experience
                   </p>
                   <p className="text-sm md:text-base">
-                    Bulgaria's Top 100 Marketing Talents (Career Show)
+                    Independent Consultant & Manager since 2020
                   </p>
                 </div>
               </div>
@@ -51,10 +51,10 @@ export default function PodcastSection() {
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Award · 2024
+                    Location
                   </p>
                   <p className="text-sm md:text-base">
-                    DigitalStars '24 Winner — Marketing Strategies & Creative
+                    London Area, United Kingdom
                   </p>
                 </div>
               </div>
@@ -84,7 +84,7 @@ export default function PodcastSection() {
             <div className="relative w-full max-w-[300px] md:max-w-[340px] mx-auto z-10">
               <div className="rounded-[2.5rem] md:rounded-[3rem] border-[8px] md:border-[12px] border-primary shadow-2xl overflow-hidden bg-primary aspect-[9/16] relative">
                 <img
-                  alt="Denislava Shishkova - Awards & Education"
+                  alt="Silviya Belahcen - Awards & Education"
                   className="w-full h-full object-cover"
                   src="https://correctdigital.com/wp-content/uploads/2024/01/service-marketing-9.jpg"
                 />

@@ -56,16 +56,16 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Mar 2026 — Present
+                  Aug 2023 — Present
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  B EYE
+                  NCG
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Strategic Account Marketing Manager
+                  Digital Marketing Manager
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Leading strategic account marketing initiatives, aligning data analytics solutions with client business goals to drive revenue and brand awareness.
+                  Managing comprehensive digital strategies, overseeing content creation, and running targeted campaigns to drive brand engagement and growth.
                 </p>
               </div>
             </div>
@@ -90,16 +90,16 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Feb 2025 — Mar 2026
+                  Jul 2020 — Present
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  B EYE
+                  INDEPENDENT
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Digital Content Creator
+                  Brand & Digital Consultant
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Created compelling digital content, managed social channels, and produced newsletters that boosted engagement and thought leadership positioning.
+                  Partnering with businesses to establish structured digital operations, develop CRM systems, and execute clear marketing strategies.
                 </p>
               </div>
             </div>
@@ -124,16 +124,16 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  8+ Years
+                  Sep 2021 — Mar 2023
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  UPWORK
+                  STUDIOMADE
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Freelance Digital Marketer & Voiceover Artist
+                  Growth Manager
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Delivered digital marketing campaigns, copywriting, and professional voiceover services for international clients across diverse industries.
+                  Spearheaded growth initiatives, executing modular services and driving digital performance for dynamic client accounts.
                 </p>
               </div>
             </div>
@@ -158,54 +158,21 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Previous Role
+                  Aug 2020 — Sep 2021
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  SILK'N
+                  MANAGED LANGUAGE
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Marketing Intern
+                  Marketing Manager
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Supported digital marketing operations at Silk'n Beautiful Technology in the Netherlands, gaining hands-on experience in campaign execution and brand management.
+                  Coordinated marketing operations, managed digital assets, and optimized workflows to support global language service delivery.
                 </p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 5 - Trinity College Dublin */}
-          <ScrollReveal>
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
-              <div className="w-full lg:w-5/12 group cursor-pointer relative">
-                <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img
-                    alt="Trinity College Dublin"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                    src="https://bitonlinelearn.com/images/course/1614663297Digital%20Marketing%20Professional%20Certification%20Training%20Course.jpg"
-                  />
-                </div>
-                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">
-                    05
-                  </span>
-                </div>
-              </div>
-              <div className="w-full lg:w-5/12 flex flex-col justify-center">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Education
-                </span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  TRINITY COLLEGE
-                </h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  MSc Digital Marketing
-                </p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Master's in Digital Marketing from Trinity College Dublin, combining strategic thinking with cutting-edge digital and AI marketing methodologies.
-                </p>
-              </div>
-            </div>
-          </ScrollReveal>
         </div>
       </div>
     </section>

@@ -29,9 +29,9 @@ export default function ScalingFoundation() {
         <ScrollReveal direction="left" distance={40}>
           <div className="relative">
             <img
-              alt="Denislava Shishkova - Digital Strategist"
+              alt="Silviya Belahcen - Digital Strategist"
               className="w-full aspect-[4/5] object-cover rounded-lg editorial-shadow"
-              src="https://media.licdn.com/dms/image/v2/D4D22AQF4Un1RH8LN1Q/feedshare-shrink_800/B4DZmqpeaLJAAk-/0/1759504623549?e=1778716800&v=beta&t=EHGaNFBlGAjqLZA3fCU-ShsLCmFzvWx75YS_6TNcHW0"
+              src="https://images.unsplash.com/photo-1543269664-76bc3997d9ea?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFya2V0aW5nJTIwZ2lybHxlbnwwfHwwfHx8MA%3D%3D"
             />
           </div>
         </ScrollReveal>
@@ -39,12 +39,12 @@ export default function ScalingFoundation() {
           <ScrollReveal delay={0.15}>
             {/* === Heading Updated to be shorter and punchier === */}
             <h3 className="text-3xl md:text-5xl font-oswald text-primary leading-tight mb-8 relative z-10">
-              Transforming complex data into clear
+              Turning scattered digital efforts into structured
               <span
                 ref={sectionRef}
                 className="relative inline-block z-0 ml-2 mr-2"
               >
-                business value
+                running systems
                 <svg
                   className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] md:w-[115%] h-[140%] md:h-[150%] text-secondary pointer-events-none -z-10"
                   viewBox="0 0 100 50"
@@ -68,7 +68,7 @@ export default function ScalingFoundation() {
                   />
                 </svg>
               </span>
-              through creative marketing.
+              through hands-on execution.
             </h3>
           </ScrollReveal>
           <ScrollReveal delay={0.3}>
@@ -78,7 +78,7 @@ export default function ScalingFoundation() {
                 <span className="material-symbols-outlined text-secondary">
                   trending_up
                 </span>
-                MSc Digital Marketing · Trinity College Dublin
+                Digital Strategy & Execution · Growing Brands
               </div>
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 mt-4">
                 <button className="bg-secondary text-white px-8 md:px-10 py-3 md:py-4 rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform flex items-center gap-2">
@@ -88,7 +88,7 @@ export default function ScalingFoundation() {
                   </span>
                 </button>
                 <div className="flex flex-row items-center gap-2 text-secondary-container font-script text-xl md:text-2xl">
-                  <span>Dublin, Ireland</span>
+                  <span>London, UK</span>
                   <span className="material-symbols-outlined">location_on</span>
                 </div>
               </div>

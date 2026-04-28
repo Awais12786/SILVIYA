@@ -6,7 +6,7 @@ export default function Navbar() {
           href="#hero"
           className="text-xl md:text-2xl font-black text-primary hover:text-secondary mb-0 transition-colors uppercase"
         >
-          DENISLAVA.S
+          SILVIYA.B
         </a>
         <div className="hidden md:flex gap-12">
           <a
@@ -32,7 +32,7 @@ export default function Navbar() {
           href="#contact"
           className="bg-primary text-white px-5 md:px-8 py-2 md:py-3 rounded-full text-[10px] md:text-sm font-bold hover:bg-secondary transition-colors uppercase whitespace-nowrap"
         >
-          Let's Collaborate
+          Discuss Your Project
         </a>
       </div>
     </nav>

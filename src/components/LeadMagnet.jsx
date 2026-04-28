@@ -43,13 +43,13 @@ export default function ContactSection() {
                 <span className="material-symbols-outlined text-secondary text-2xl md:text-3xl">
                   mail
                 </span>
-                denislava2000@gmail.com
+                silviya.belahcen@gmail.com
               </div>
               <div className="flex items-center gap-4 text-primary font-bold text-sm md:text-base">
                 <span className="material-symbols-outlined text-secondary text-2xl md:text-3xl">
                   phone
                 </span>
-                +359 879 400 506
+                +44 7889 253543
               </div>
             </div>
           </ScrollReveal>

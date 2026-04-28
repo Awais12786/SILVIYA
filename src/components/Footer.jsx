@@ -7,14 +7,14 @@ export default function Footer() {
         <ScrollReveal>
           <div>
             <span className="text-3xl font-black text-surface mb-6 block uppercase">
-              DENISLAVA SHISHKOVA
+              SILVIYA BELAHCEN
             </span>
             <p className="text-surface/60 mb-8 max-w-xs">
-              Award-winning digital strategist and marketing specialist helping brands grow through creative campaigns and AI-driven insights.
+              Bringing clarity, direction, and hands-on execution to digital work that feels scattered. Digital Strategy & Execution for Growing Brands.
             </p>
             <div className="flex gap-4 mb-8">
               <a
-                href="mailto:denislava2000@gmail.com"
+                href="mailto:silviya.belahcen@gmail.com"
                 className="w-10 h-10 rounded-full border border-surface/20 flex items-center justify-center hover:bg-secondary hover:border-secondary transition-colors cursor-pointer"
               >
                 <span className="material-symbols-outlined text-sm">
@@ -22,7 +22,7 @@ export default function Footer() {
                 </span>
               </a>
               <a
-                href="https://instagram.com/denislavaash"
+                href="https://linkedin.com/in/silviya-belahcen/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-surface/20 flex items-center justify-center hover:bg-secondary hover:border-secondary transition-colors cursor-pointer"
@@ -34,7 +34,7 @@ export default function Footer() {
               href="#contact"
               className="inline-block text-center bg-secondary text-white px-8 py-3 rounded-full font-bold w-full hover:bg-secondary/90 transition-colors"
             >
-              LET'S COLLABORATE
+              DISCUSS YOUR PROJECT
             </a>
           </div>
         </ScrollReveal>
@@ -87,22 +87,22 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <span className="text-surface/80 cursor-default">
-                  AI Marketing
+                  Social Media & Content
                 </span>
               </li>
               <li>
                 <span className="text-surface/80 cursor-default">
-                  Content Strategy
+                  Websites & Content
                 </span>
               </li>
               <li>
                 <span className="text-surface/80 cursor-default">
-                  B2B Growth
+                  Email & CRM
                 </span>
               </li>
               <li>
                 <span className="text-surface/80 cursor-default">
-                  Event Marketing
+                  Digital Systems
                 </span>
               </li>
             </ul>
@@ -116,16 +116,16 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="https://instagram.com/denislavaash"
+                  href="https://linkedin.com/in/silviya-belahcen/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-surface/80 hover:text-surface transition-colors"
                 >
-                  Instagram
+                  LinkedIn
                 </a>
               </li>
               <li>
-                <a href="mailto:denislava2000@gmail.com" className="text-surface/80 cursor-pointer hover:text-surface transition-colors">
+                <a href="mailto:silviya.belahcen@gmail.com" className="text-surface/80 cursor-pointer hover:text-surface transition-colors">
                   Email
                 </a>
               </li>
@@ -137,27 +137,27 @@ export default function Footer() {
         <div className="max-w-screen-2xl mx-auto px-8 mb-12">
           <div className="grid grid-cols-5 gap-4">
             <img
-              alt="Denislava Shishkova Portfolio 1"
+              alt="Silviya Belahcen Portfolio 1"
               className="aspect-square object-cover rounded-lg"
               src="/beatriz-portrait.png"
             />
             <img
-              alt="Denislava Shishkova Portfolio 2"
+              alt="Silviya Belahcen Portfolio 2"
               className="aspect-square object-cover rounded-lg"
               src="/beatriz-bio.png"
             />
             <img
-              alt="Denislava Shishkova Portfolio 3"
+              alt="Silviya Belahcen Portfolio 3"
               className="aspect-square object-cover rounded-lg"
               src="/beatriz-creative.png"
             />
             <img
-              alt="Denislava Shishkova Portfolio 4"
+              alt="Silviya Belahcen Portfolio 4"
               className="aspect-square object-cover rounded-lg"
               src="/beatriz-event.png"
             />
             <img
-              alt="Denislava Shishkova Portfolio 5"
+              alt="Silviya Belahcen Portfolio 5"
               className="aspect-square object-cover rounded-lg"
               src="/beatriz-corporate.png"
             />
@@ -166,7 +166,7 @@ export default function Footer() {
       </ScrollReveal>
       <div className="border-t border-surface/10 pt-12 px-8 w-full max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
         <span className="font-headline text-sm tracking-wide text-surface/60 uppercase">
-          © 2026 DENISLAVA SHISHKOVA. ALL RIGHTS RESERVED.
+          © 2026 SILVIYA BELAHCEN. ALL RIGHTS RESERVED.
         </span>
         <div className="flex gap-8">
           <a

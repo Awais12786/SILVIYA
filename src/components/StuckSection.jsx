@@ -2,16 +2,16 @@ import { motion } from "framer-motion";
 import ScrollReveal from "./ScrollReveal";
 
 const marqueeItems = [
-  "AI Marketing",
-  "Content Strategy",
-  "B2B Growth",
-  "Event Marketing",
-  "Digital Strategy",
-  "AI Marketing",
-  "Content Strategy",
-  "B2B Growth",
-  "Event Marketing",
-  "Digital Strategy",
+  "Digital Systems",
+  "Brand Strategy",
+  "Email Marketing",
+  "Web Content",
+  "Hands-on Execution",
+  "Digital Systems",
+  "Brand Strategy",
+  "Email Marketing",
+  "Web Content",
+  "Hands-on Execution",
 ];
 
 export default function StuckSection() {
@@ -41,7 +41,7 @@ export default function StuckSection() {
         <div>
           <ScrollReveal>
             <h3 className="text-4xl md:text-6xl font-oswald leading-[1.1] mb-8 uppercase">
-              DIGITAL STRATEGY, CONTENT CREATION & AI-DRIVEN MARKETING
+              MORE THAN STRATEGY. FULL-PICTURE EXECUTION.
             </h3>
           </ScrollReveal>
           <ScrollReveal delay={0.15}>
@@ -49,19 +49,19 @@ export default function StuckSection() {
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Building data-driven campaigns that turn complex insights into clear, measurable business growth.
+                  I work across the full picture—social, websites, email, and systems, ensuring everything connects.
                 </p>
               </li>
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Crafting compelling content and newsletters that spark conversations and position brands as thought leaders.
+                  Most businesses struggle with structure and actually getting things done. That’s where I step in.
                 </p>
               </li>
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Leveraging AI search trends (AEO, GEO) and B2B social strategies across Reddit, Quora, and LinkedIn.
+                  I also volunteer to build communities, because a human-centric approach is at the core of my work.
                 </p>
               </li>
             </ul>
@@ -78,7 +78,7 @@ export default function StuckSection() {
         <ScrollReveal direction="right" distance={40}>
           <div className="relative flex justify-center mt-10 md:mt-0">
             <img
-              alt="Denislava Shishkova - Digital Marketing"
+              alt="Silviya Belahcen - Digital Marketing"
               className="w-full max-w-md aspect-square object-cover rounded-xl shadow-2xl"
               src="https://img.freepik.com/premium-photo/portrait-smiling-beautiful-business-asian-woman-with-suit-working-office-desk-using-computer_1645-273.jpg"
             />

@@ -2,19 +2,19 @@ import { motion } from "framer-motion";
 
 const differentiators = [
   {
-    icon: "insights",
-    title: "Digital Strategy & AI",
-    description: "Optimizing visibility through AEO, GEO, and AI-powered search strategies that future-proof brand presence.",
+    icon: "layers",
+    title: "Structured Systems",
+    description: "Turning scattered digital efforts into structured, running systems that work together.",
   },
   {
-    icon: "edit_note",
-    title: "Content & Copywriting",
-    description: "Crafting newsletters, articles, and creative campaigns that position brands as industry thought leaders.",
+    icon: "groups",
+    title: "Human-Centric",
+    description: "Building communities and maintaining a human-centric approach in all digital work.",
   },
   {
-    icon: "campaign",
-    title: "Corporate Event Marketing",
-    description: "Planning and executing high-impact events like Qlik Connect and HealthyStart that drive engagement and leads.",
+    icon: "build",
+    title: "Hands-on Execution",
+    description: "Bringing clarity, direction, and hands-on execution to digital marketing and operations.",
   }
 ];
 
@@ -46,17 +46,17 @@ export default function DifferentiatorSection() {
             className="lg:col-span-5 lg:sticky lg:top-32"
           >
             <p className="font-script text-3xl md:text-4xl mb-4 text-accent-pink">
-              Core Expertise
+              My Approach
             </p>
             <h2 className="text-5xl md:text-7xl font-oswald text-surface tracking-tighter leading-[1.05] uppercase mb-6">
-              Strategy & Growth
+              Structure & Clarity
             </h2>
             <p className="text-surface/70 text-base md:text-lg max-w-md leading-relaxed mb-8">
-              I mix creativity with data-driven strategy. With a Master's from Trinity College Dublin and years in international business, I help brands build campaigns that spark conversations and drive real growth.
+              More than just strategy. I work across the full picture—social, websites, email, and systems. Most businesses struggle with structure and actually getting things done. That’s where I step in. I keep things simple, structured, and effective.
             </p>
             <div className="border-l-4 border-secondary-container pl-6 py-2">
               <p className="text-surface font-oswald text-2xl uppercase tracking-wide">
-                Data-driven marketing for measurable results.
+                Direct, human, and structured execution.
               </p>
             </div>
           </motion.div>
